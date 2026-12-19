@@ -120,17 +120,17 @@ h3 { font-size: 1.25rem; font-weight: 500; }
 .section-dark .btn, .section-dark .btn:hover { color: #fff; }
 .run-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 22px; }
 .run-grid > * { min-width: 0; }
-.run-card { background: rgba(255, 255, 255, .05); border: 1px solid rgba(255, 255, 255, .1); border-radius: var(--radius); padding: 22px; }
+.run-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow); }
 .run-card h3 { font-weight: 650; font-size: 1.1rem; }
 table { width: 100%; border-collapse: collapse; font-size: .93rem; }
-th { text-align: left; font-weight: 600; color: #b4c4bb; font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; padding: 0 8px 8px 0; }
-td { padding: 9px 8px 9px 0; border-top: 1px solid rgba(255, 255, 255, .1); }
-td.num { font-variant-numeric: tabular-nums; font-weight: 600; color: #fff; }
+th { text-align: left; font-weight: 600; color: var(--ink-soft); font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; padding: 0 8px 8px 0; }
+td { padding: 9px 8px 9px 0; border-top: 1px solid var(--line); }
+td.num { font-variant-numeric: tabular-nums; font-weight: 600; color: var(--ink); }
 td.num, .run-card td:last-child { white-space: nowrap; }
 .timeline { list-style: none; padding: 0; margin: 0; }
-.timeline li { display: grid; grid-template-columns: 96px 1fr; gap: 10px; padding: 9px 0; border-top: 1px solid rgba(255, 255, 255, .1); font-size: .93rem; }
+.timeline li { display: grid; grid-template-columns: 96px 1fr; gap: 10px; padding: 9px 0; border-top: 1px solid var(--line); font-size: .93rem; }
 .timeline li:first-child { border-top: 0; }
-.when { color: #f0b37e; font-weight: 600; }
+.when { color: #a85a1c; font-weight: 600; }
 .plain { padding-left: 1.1em; margin: 0; font-size: .93rem; }
 
 /* running teaser (home page) */
@@ -169,9 +169,7 @@ td.num, .run-card td:last-child { white-space: nowrap; }
 .log summary span { font-family: Inter, system-ui, sans-serif; font-weight: 400; font-size: .9rem; color: var(--ink-soft); margin-left: 8px; }
 .log .table-wrap { overflow-x: auto; padding: 0 22px 8px; }
 .log table { min-width: 600px; }
-.log th { color: var(--ink-soft); }
-.log td { border-top: 1px solid var(--line); vertical-align: top; }
-.log td.num { color: var(--ink); white-space: nowrap; }
+.log td { vertical-align: top; }
 .log td:first-child { white-space: nowrap; color: var(--ink-soft); }
 .log .race-sub { display: block; font-size: .82rem; color: var(--ink-soft); }
 .log tr.pr td { background: var(--tint); }
